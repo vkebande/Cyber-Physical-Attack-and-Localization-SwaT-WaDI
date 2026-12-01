@@ -1,0 +1,17 @@
+method,event_id,event_start,event_observations,detected,detection_delay_seconds,detected_attack_observations,event_recall
+Autoencoder,12,2017-10-11 11:59:00,361,True,36.0,259,0.7174515235457064
+Autoencoder,13,2017-10-11 12:07:30,203,False,,0,0.0
+Autoencoder,14,2017-10-11 12:16:00,577,True,30.0,12,0.02079722703639515
+Autoencoder,15,2017-10-11 15:26:30,631,False,,0,0.0
+Isolation Forest,12,2017-10-11 11:59:00,361,False,,0,0.0
+Isolation Forest,13,2017-10-11 12:07:30,203,False,,0,0.0
+Isolation Forest,14,2017-10-11 12:16:00,577,False,,0,0.0
+Isolation Forest,15,2017-10-11 15:26:30,631,False,,0,0.0
+Temporal XGBoost,12,2017-10-11 11:59:00,361,True,59.0,3,0.008310249307479225
+Temporal XGBoost,13,2017-10-11 12:07:30,203,False,,0,0.0
+Temporal XGBoost,14,2017-10-11 12:16:00,577,False,,0,0.0
+Temporal XGBoost,15,2017-10-11 15:26:30,631,False,,0,0.0
+Proposed Late-Fusion Ensemble,12,2017-10-11 11:59:00,361,True,0.0,361,1.0
+Proposed Late-Fusion Ensemble,13,2017-10-11 12:07:30,203,False,,0,0.0
+Proposed Late-Fusion Ensemble,14,2017-10-11 12:16:00,577,True,25.0,30,0.05199306759098787
+Proposed Late-Fusion Ensemble,15,2017-10-11 15:26:30,631,True,275.0,6,0.009508716323296355

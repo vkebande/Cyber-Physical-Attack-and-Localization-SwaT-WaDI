@@ -1,0 +1,29 @@
+method,event_id,event_start,detected,first_alert,delay_seconds,event_observations,alert_observations
+Autoencoder,35,2016-01-01 17:18:56,False,,,481,0
+Autoencoder,36,2016-01-01 22:16:01,False,,,540,0
+Autoencoder,37,2016-01-02 11:17:02,True,2016-01-02 11:17:51,49.0,469,420
+Autoencoder,38,2016-01-02 11:31:38,False,,,281,0
+Autoencoder,39,2016-01-02 11:43:48,False,,,401,0
+Autoencoder,40,2016-01-02 11:51:42,True,2016-01-02 11:52:21,39.0,297,258
+Autoencoder,41,2016-01-02 13:13:02,False,,,1690,0
+Isolation Forest,35,2016-01-01 17:18:56,True,2016-01-01 17:19:39,43.0,481,15
+Isolation Forest,36,2016-01-01 22:16:01,True,2016-01-01 22:16:01,0.0,540,109
+Isolation Forest,37,2016-01-02 11:17:02,True,2016-01-02 11:17:03,1.0,469,438
+Isolation Forest,38,2016-01-02 11:31:38,True,2016-01-02 11:32:16,38.0,281,216
+Isolation Forest,39,2016-01-02 11:43:48,False,,,401,0
+Isolation Forest,40,2016-01-02 11:51:42,True,2016-01-02 11:52:22,40.0,297,257
+Isolation Forest,41,2016-01-02 13:13:02,False,,,1690,0
+Temporal XGBoost,35,2016-01-01 17:18:56,False,,,481,0
+Temporal XGBoost,36,2016-01-01 22:16:01,False,,,540,0
+Temporal XGBoost,37,2016-01-02 11:17:02,False,,,469,0
+Temporal XGBoost,38,2016-01-02 11:31:38,True,2016-01-02 11:35:49,251.0,281,12
+Temporal XGBoost,39,2016-01-02 11:43:48,False,,,401,0
+Temporal XGBoost,40,2016-01-02 11:51:42,True,2016-01-02 11:54:12,150.0,297,147
+Temporal XGBoost,41,2016-01-02 13:13:02,False,,,1690,0
+Proposed Late-Fusion Ensemble,35,2016-01-01 17:18:56,False,,,481,0
+Proposed Late-Fusion Ensemble,36,2016-01-01 22:16:01,False,,,540,0
+Proposed Late-Fusion Ensemble,37,2016-01-02 11:17:02,True,2016-01-02 11:20:09,187.0,469,1
+Proposed Late-Fusion Ensemble,38,2016-01-02 11:31:38,True,2016-01-02 11:35:48,250.0,281,13
+Proposed Late-Fusion Ensemble,39,2016-01-02 11:43:48,False,,,401,0
+Proposed Late-Fusion Ensemble,40,2016-01-02 11:51:42,True,2016-01-02 11:53:58,136.0,297,161
+Proposed Late-Fusion Ensemble,41,2016-01-02 13:13:02,False,,,1690,0

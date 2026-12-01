@@ -1,0 +1,18 @@
+{
+  "sampling_interval_seconds": 1,
+  "rolling_window_observations": 10,
+  "rolling_window_seconds": 10,
+  "base_process_features": 123,
+  "temporal_feature_count": 492,
+  "ensemble_feature_count": 494,
+  "temporal_features": [
+    "current_value",
+    "first_difference",
+    "causal_rolling_mean",
+    "causal_rolling_standard_deviation"
+  ],
+  "ensemble_evidence": [
+    "autoencoder_reconstruction_error",
+    "isolation_forest_anomaly_score"
+  ]
+}

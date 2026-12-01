@@ -1,0 +1,11 @@
+item,value
+normal_rows,1209601
+attack_period_rows,172801
+process_features,123
+scale_corrections_normal,0
+scale_corrections_attack_period,94226
+missing_values_normal_before,50
+missing_values_attack_before,0
+missing_values_normal_after,0
+missing_values_attack_after,0
+removed_empty_features,"2_LS_001_AL, 2_LS_002_AL, 2_P_001_STATUS, 2_P_002_STATUS"

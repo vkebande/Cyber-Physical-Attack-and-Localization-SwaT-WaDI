@@ -1,0 +1,5 @@
+method,detected_events,total_events,event_detection_rate,mean_delay_seconds,median_delay_seconds
+Autoencoder,2,4,0.5,33.0,33.0
+Isolation Forest,0,4,0.0,,
+Proposed Late-Fusion Ensemble,3,4,0.75,100.0,25.0
+Temporal XGBoost,1,4,0.25,59.0,59.0

@@ -1,0 +1,12 @@
+{
+  "method": "symmetric standardized-value capping",
+  "lower_bound": -10.0,
+  "upper_bound": 10.0,
+  "fitted_using": "Fixed engineering threshold applied after normal-reference-only standardization",
+  "purpose": "Prevent rare near-constant variables from dominating reconstruction loss while preserving large deviations as anomalous.",
+  "planned_sensitivity_values": [
+    5.0,
+    10.0,
+    20.0
+  ]
+}

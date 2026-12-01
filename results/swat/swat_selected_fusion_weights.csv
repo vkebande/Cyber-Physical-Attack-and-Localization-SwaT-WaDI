@@ -1,0 +1,2 @@
+xgboost_weight,autoencoder_weight,isolation_forest_weight,selection_dataset,selection_metric
+0.1,0.0,0.9,validation,PR-AUC

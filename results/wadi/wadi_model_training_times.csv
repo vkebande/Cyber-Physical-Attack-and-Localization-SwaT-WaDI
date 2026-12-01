@@ -1,0 +1,5 @@
+method,training_seconds
+Autoencoder,33.63121938705444
+Isolation Forest,0.890064001083374
+Temporal XGBoost,12.879468202590942
+Proposed Ensemble,11.550272703170776

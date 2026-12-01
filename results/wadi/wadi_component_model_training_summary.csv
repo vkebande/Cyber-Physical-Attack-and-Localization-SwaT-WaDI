@@ -1,0 +1,19 @@
+component,positive_training_observations,negative_training_observations,model_trained,reason
+1_AIT_001_PV,270,6418,True,
+1_AIT_002_PV,699,5989,True,
+1_FIT_001_PV,591,6097,True,
+1_MV_001_STATUS,1517,5171,True,
+1_P_001_STATUS,0,6688,False,No positive training observations
+1_P_003_STATUS,0,6688,False,No positive training observations
+1_P_005_STATUS,0,6688,False,No positive training observations
+1_P_006_STATUS,0,6688,False,No positive training observations
+2_LT_002_PV,1741,4947,True,
+2_MCV_007_CO,581,6107,True,
+2_MCV_101_CO,1522,5166,True,
+2_MCV_201_CO,1522,5166,True,
+2_MCV_301_CO,851,5837,True,
+2_MCV_401_CO,851,5837,True,
+2_MCV_501_CO,851,5837,True,
+2_MCV_601_CO,851,5837,True,
+2_MV_003_STATUS,409,6279,True,
+2_PIC_003_SP,0,6688,False,No positive training observations

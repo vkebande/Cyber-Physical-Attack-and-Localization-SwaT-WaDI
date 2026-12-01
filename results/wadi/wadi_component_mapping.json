@@ -1,0 +1,20 @@
+{
+  "1_AIT_001_PV": "component__1_AIT_001_PV",
+  "1_AIT_002_PV": "component__1_AIT_002_PV",
+  "1_FIT_001_PV": "component__1_FIT_001_PV",
+  "1_MV_001_STATUS": "component__1_MV_001_STATUS",
+  "1_P_001_STATUS": "component__1_P_001_STATUS",
+  "1_P_003_STATUS": "component__1_P_003_STATUS",
+  "1_P_005_STATUS": "component__1_P_005_STATUS",
+  "1_P_006_STATUS": "component__1_P_006_STATUS",
+  "2_LT_002_PV": "component__2_LT_002_PV",
+  "2_MCV_007_CO": "component__2_MCV_007_CO",
+  "2_MCV_101_CO": "component__2_MCV_101_CO",
+  "2_MCV_201_CO": "component__2_MCV_201_CO",
+  "2_MCV_301_CO": "component__2_MCV_301_CO",
+  "2_MCV_401_CO": "component__2_MCV_401_CO",
+  "2_MCV_501_CO": "component__2_MCV_501_CO",
+  "2_MCV_601_CO": "component__2_MCV_601_CO",
+  "2_MV_003_STATUS": "component__2_MV_003_STATUS",
+  "2_PIC_003_SP": "component__2_PIC_003_SP"
+}

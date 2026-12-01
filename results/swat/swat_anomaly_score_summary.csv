@@ -1,0 +1,5 @@
+score,minimum,median,maximum
+autoencoder_normal,0.0003563653,0.005844684,2.4752045
+autoencoder_validation,0.17005628,0.565296,23.903713
+isolation_normal,0.34230435,0.3848212,0.7483263
+isolation_validation,0.44449192,0.52764094,0.75879645

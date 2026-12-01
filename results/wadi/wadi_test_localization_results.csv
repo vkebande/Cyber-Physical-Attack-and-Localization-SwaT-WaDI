@@ -1,0 +1,5 @@
+event_id,detected,alert_observations,true_components,top_1_feature,top_3_features,top_5_features,top_1_hit,top_3_hit,top_5_hit,true_component_recall_at_5,true_zones,predicted_zone,zone_correct
+12,True,361,2_MCV_007_CO,2_MCV_007_CO,2_MCV_007_CO|2_PIT_002_PV|2_LT_002_PV,2_MCV_007_CO|2_PIT_002_PV|2_LT_002_PV|2_FIT_002_PV|2_DPIT_001_PV,True,True,True,1.0,2,2.0,True
+13,False,0,2_PIC_003_SP,,,,False,False,False,0.0,2,,False
+14,True,30,1_P_001_STATUS|1_P_003_STATUS,2_LS_501_AH,2_LS_501_AH|1_P_003_STATUS|1_MV_001_STATUS,2_LS_501_AH|1_P_003_STATUS|1_MV_001_STATUS|1_FIT_001_PV|1_P_001_STATUS,False,True,True,1.0,1,2.0,False
+15,True,6,2_LT_002_PV,2_DPIT_001_PV,2_DPIT_001_PV|2_PIT_002_PV|1_P_004_STATUS,2_DPIT_001_PV|2_PIT_002_PV|1_P_004_STATUS|3_P_004_STATUS|1_MV_003_STATUS,False,False,False,0.0,2,2.0,True

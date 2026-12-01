@@ -1,0 +1,3 @@
+boundary,timestamp,rule
+training_to_validation,2017-10-11 02:22:20,Midpoint between events 8 and 9
+validation_to_testing,2017-10-11 11:53:00,Midpoint between events 11 and 12
